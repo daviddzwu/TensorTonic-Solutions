@@ -8,7 +8,6 @@ def normalize_3d(v: list) -> np.ndarray:
 
     vector = np.asarray(v, dtype=float)
     norm = np.sqrt(np.sum(vector ** 2, axis=-1, keepdims=True), dtype=float)
-    safe_norm = np.where(norm == 0.0, 1.0, norm)
 
-    return vector / safe_norm
+    return np.divide(vector, norm, out=np.zeros_like(vector), where=norm != 0)
     
