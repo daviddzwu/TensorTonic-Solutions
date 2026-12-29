@@ -31,6 +31,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Compute Pearson Correlation Matrix](https://www.tensortonic.com/problems/pearson-correlation?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute the Pearson correlation matrix between numeric features using centered covariance and standard deviations. |
 | [Sample Variance & Standard Deviation](https://www.tensortonic.com/problems/sample-var-std?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute sample variance and standard deviation with Bessel's correction from a numeric collection. |
 | [Implement Sigmoid in NumPy](https://www.tensortonic.com/problems/sigmoid-numpy?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. |
+| [One-Sample t-Test](https://www.tensortonic.com/problems/t-test-one-sample?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute a one-sample t-statistic in NumPy using the sample mean, Bessel-corrected deviation, and hypothesized mean. |
 | [Compute 3D Vector Norm](https://www.tensortonic.com/problems/vector-norm-3d?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute the Euclidean norm of a 3D vector from the square root of summed squared coordinates. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/daviddzwu?utm_source=github&utm_medium=community&utm_campaign=solutions)
